@@ -322,7 +322,7 @@ async def _submit_match_impl(ctx: "DeadlockContext", match_id: str) -> None:
         elif code == 429:
             error_data = json.loads(e.read().decode("utf-8"))
             quota =  error_data.get("error", {}).get("quota", {})
-            limit = quota.get("limit")
+            #limit = quota.get("limit")
             period = quota.get("period")
             if period < 60:
                 period_message = f"{period} second(s)"
@@ -332,7 +332,8 @@ async def _submit_match_impl(ctx: "DeadlockContext", match_id: str) -> None:
                 period_message = f"{period // 3600} hour(s)"
             else:
                 period_message = "unknown time period"
-            ctx.output(f"API rate limit reached (429). Please try again in {period_message} — the API allows {limit} requests per {period_message}.")
+            ctx.output(f"API rate limit reached (429). Please try again in {period_message}.")
+            ctx.output("API's rate limit is high don't know how the limit was reached??")
         elif code == 503:
             ctx.output("API temporarily unavailable (503). Please wait 5 minutes and try again.")
         else:

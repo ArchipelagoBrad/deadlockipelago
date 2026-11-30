@@ -2,6 +2,10 @@
 
 This guide will allow you to self host Deadlock-API locally allowing you to no longer be rate-limited.
 
+**BETA** - Self hosting may not work as intended.
+
+**Rate limit was changed to be data based this is most likely not needed anymore.**
+
 ---
 
 ## Prerequisite

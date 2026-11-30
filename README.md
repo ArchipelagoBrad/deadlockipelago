@@ -6,6 +6,15 @@ An [Archipelago](https://archipelago.gg/) world and client for **Deadlock** - a 
 
 ---
 
+## Notice
+
+**From GreenJ (Current Maintainer):**
+Due to lack of free time this APWorld is currently maintence only, simply fixing bugs as needed and only adding new content relating to major game changes such as new heroes. No other new features or optimizations are currently being worked on.
+
+If you wish to contribute new features depending on the feature do a pull request and I can check it out if possible. For features that may be too large of scope (rewrites/multiple large feature additions) reach out to ArchipelagoBrad on discord as creative decisions would fall with him as owner of the world. If you wish to take-over the continued support/maintence also reach out to him for the same reason.
+
+---
+
 ## Contents
 
 - [Requirements](#requirements)
@@ -47,7 +56,9 @@ Install it once (Windows, Linux, Docker, or NixOS) and leave it running; then pl
 
 ## Docker Self-Hosting
 
-[Click Here for to go to the docker self-host guide](https://github.com/ArchipelagoBrad/deadlockipelago/blob/main/local-deadlock-api/Self_Host_Guide.md). Self hosting a docker container lets you run your own version of deadlock-api bypassing the api limit; however, hosting a docker image is more complex and uses extra resources.
+~~[Click Here for to go to the docker self-host guide](https://github.com/ArchipelagoBrad/deadlockipelago/blob/main/local-deadlock-api/Self_Host_Guide.md). Self hosting a docker container lets you run your own version of deadlock-api bypassing the api limit; however, hosting a docker image is more complex and uses extra resources.~~
+**Self-Hosting was a beta that is no longer being tested use at your own risk.**
+**Rate Limit is data requested based making hitting it unlikely. Self hosting is most likely no longer needed.**
 
 ---
 
